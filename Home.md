@@ -1,4 +1,3 @@
-Welcome to the ximod-architect wiki!
 # XIMOD Architect
 
 **A modern, cross-platform FOMOD installer creation tool for Bethesda game mods.**
