@@ -1,7 +1,7 @@
 # Building from Source
 
 ## Prerequisites
-- **Rust 1.70+** — install from <https://rustup.rs>. (The project uses the 2024 edition, so
+- **Rust 1.85+** — install from <https://rustup.rs>. (The project uses the 2024 edition, so
   a recent toolchain is required.)
 - **Linux only:** system development libraries. The quickest way is the helper script,
   which detects your distribution (Debian/Ubuntu, Fedora, Arch):
