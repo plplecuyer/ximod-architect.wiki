@@ -1,8 +1,9 @@
 # Building from Source
 
 ## Prerequisites
-- **Rust 1.85+** — install from <https://rustup.rs>. (The project uses the 2024 edition, so
-  a recent toolchain is required.)
+- **Rust 1.97.1+** — install from <https://rustup.rs>. (The project uses the 2024 edition;
+  the declared minimum supported Rust version for 1.0.2 is 1.97.1, so a recent toolchain is
+  required. Run `rustup update` if `cargo build` reports a too-old toolchain.)
 - **Linux only:** system development libraries. The quickest way is the helper script,
   which detects your distribution (Debian/Ubuntu, Fedora, Arch):
 
@@ -46,6 +47,6 @@ binaries — and the Windows `setup.exe` — automatically on every `vX.Y.Z` tag
 them to a GitHub Release. Push a tag to trigger it:
 
 ```bash
-git tag -a v1.0.0 -m "XIMOD Architect 1.0.0"
-git push origin v1.0.0
+git tag -a v1.0.2 -m "XIMOD Architect 1.0.2"
+git push origin v1.0.2
 ```

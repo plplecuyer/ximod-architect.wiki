@@ -14,7 +14,13 @@ each plugin installs, condition flags, dependency patterns and conditional insta
 builds this from the **Install Steps**, **Required Installs** and **Conditional Installs**
 tabs.
 
-XIMOD Architect implements the full **ModuleConfig 5.0** feature set.
+XIMOD Architect implements the full **ModuleConfig 5.0** feature set. This includes the two
+conditional-rules constructs edited visually since **1.0.2** (see [[Conditional Rules]]):
+
+- a plugin's `<dependencyType>` block — a `<defaultType>` plus `<pattern>` entries — which
+  makes an option's type dynamic (written by the **Plugin dependencies** panel);
+- a step's `<visible>` block, which shows a step only when its dependencies match (written by
+  the **Step visibility conditions** panel).
 
 ## Encoding
 Generated files are written in **UTF-8**. When reopening files created by other tools,

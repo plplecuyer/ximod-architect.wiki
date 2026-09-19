@@ -13,6 +13,7 @@
 **Reference**
 - [[FOMOD Format]]
 - [[Selection and Plugin Types]]
+- [[Conditional Rules]]
 - [[Supported Games]]
 - [[Internationalization]]
 

@@ -30,6 +30,13 @@ you save, subsequent launches start directly in your chosen language.
 8. **File → Export distribution archive** produces a ready-to-upload `.zip`, laid out
    exactly as mod managers and Nexus expect. See [[Built-in Tools]].
 
+## Going further: conditional rules
+
+To build a "smart" installer that reacts to what the player already has, use the conditional
+editors in the **Install Steps** tab (added in **1.0.2**): the **Plugin dependencies** panel
+makes an option's type depend on an `.esp` state or a flag, and the **Step visibility
+conditions** panel shows a step only when its conditions match. See [[Conditional Rules]].
+
 ## Tips
 
 - Click an item in a list to **select** it and view its details; use the **arrow buttons**
@@ -37,3 +44,5 @@ you save, subsequent launches start directly in your chosen language.
   [[User Interface]].
 - The **XML editor** validates your `ModuleConfig.xml` live; the **Properties** window is a
   handy country/language reference. See [[Built-in Tools]].
+- Use the **interactive preview** to test your conditional rules before publishing — step
+  through the installer as the player will see it. See [[Built-in Tools]].

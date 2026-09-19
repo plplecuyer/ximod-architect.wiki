@@ -29,6 +29,16 @@ right). The **arrow buttons** (◀ ▶ for steps, ▲ ▼ for groups and plugins
 selected item — they change its position in the list, which determines the order the player
 sees and the install order. The selected item stays selected and follows its new position.
 
+**Conditional rules (1.0.2).** Two panels in this tab let you make the installer dynamic:
+
+- a **Plugin dependencies** panel in the selected plugin's details, to make its *type*
+  depend on the state of an `.esp` or a flag (e.g. *NotUsable* until a required plugin is
+  active);
+- a **Step visibility conditions** panel for the selected step, to show that step only when
+  its conditions match.
+
+See [[Conditional Rules]] for the full reference.
+
 ### Required Installs
 Files and folders that are always installed, regardless of the player's choices.
 
