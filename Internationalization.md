@@ -9,6 +9,13 @@ code (`eng`, `fra`, `deu`, `jpn`, `zho`, `kor`, `rus`, `tur`, …).
   non-Latin scripts like Japanese, Simplified Chinese, Korean and Russian — displays
   correctly, with no missing-glyph boxes.
 
+## User manuals
+
+Beyond the interface, the full **user manual** is available in **32 languages**: English and
+French (the reference versions, bundled with the app) plus **30 others**, free to download
+from the [Manuals/ folder of the GitHub repository](https://github.com/plplecuyer/ximod-architect/tree/main/Manuals).
+This is the same set of 32 languages as the interface, kept in step release after release.
+
 ## Translating the interface
 
 Use the built-in **Translation editor** (Options → Translation): pick a source language to
