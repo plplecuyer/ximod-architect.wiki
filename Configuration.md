@@ -16,9 +16,21 @@ automatically:
 
 ## What is stored
 `Config.ini` keeps your interface language and country, theme, font size, "replace
-newlines" option, splash-screen duration, recent files, and the remembered positions and
+newlines" option, splash-screen duration, recent files, the update-check preferences
+(`CheckUpdates`, `LastUpdateCheck`, `SkipUpdateVersion`), and the remembered positions and
 sizes of the free tool windows. It is a plain INI file; you normally never edit it by hand.
 
 > On uninstall (Windows installer), the app and its data are removed but your
 > `%APPDATA%\XIMOD Architect` settings are kept on purpose, so a reinstall restores your
 > preferences.
+
+## Update check and privacy
+
+When **Check for updates on startup** is enabled (the default), XIMOD queries the public
+GitHub Releases API once per day to see whether a newer version exists, and shows a banner if
+so (see [[User Interface]]). This is the only network request the application makes: it sends
+no personal data, only a standard HTTPS request for the latest release number. `LastUpdateCheck`
+records the date of the last check so it runs at most once a day, and `SkipUpdateVersion`
+remembers a version you chose to skip. You can turn the whole thing off in
+**Settings → Check for updates on startup** (`CheckUpdates=0`); a manual **Help → Check for
+updates** still works when you want it.

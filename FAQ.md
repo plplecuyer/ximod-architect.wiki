@@ -33,5 +33,13 @@ Fedora, Arch). See [[Building from Source]].
 Release builds are signed ad-hoc (not notarized). Right-click the app → **Open**, then
 confirm, to allow it the first time.
 
+### Does XIMOD connect to the internet? How do the update notifications work?
+By default XIMOD checks once per day, on startup, whether a newer version is available, and
+shows a banner if so. That is the only network request it makes — a single HTTPS call to the
+public GitHub Releases API, sending no personal data. It never downloads or installs anything
+automatically; you follow a link to Nexus or GitHub. You can disable it in **Settings → Check
+for updates on startup**, or trigger it manually with **Help → Check for updates**. See
+[[Configuration]].
+
 ### Can I use it without a GUI?
 Yes — see [[Command Line]] for `validate` / `build` / `package`.

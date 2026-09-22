@@ -12,7 +12,7 @@ accessible to the whole modding community (see [[Credits and Permissions]]).
 - **Submit code** via pull requests.
 
 ## Development setup
-See [[Building from Source]]. In short: install Rust 1.97.1+, `cargo build`, `cargo run`.
+See [[Building from Source]]. In short: install Rust 1.98.1+, `cargo build`, `cargo run`.
 
 ## Pull request guidelines
 - Keep changes focused and describe what and why.

@@ -28,6 +28,7 @@ Rust port of Wenderer's original [FOMOD Creation Tool](https://www.nexusmods.com
 - Built-in **XML editor** with live validation, a read-only **country/language explorer**, and an in-app **translation editor**.
 - **32 interface languages**, including non-Latin scripts (Japanese, Simplified Chinese, Korean, Russian…), with bundled Noto fonts loaded on demand.
 - **Command-line mode** (`validate` / `build` / `package`) for scripts and CI.
+- **Update notifications**: an optional, once-a-day check that tells you when a newer release is out (see [[Configuration]]).
 
 ## Quick links
 

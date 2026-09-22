@@ -7,7 +7,7 @@ The main window is organized as a menu bar plus four tabs.
 - **File** — New, Open folder, Open file, Save, Recent files, Merge FOMOD, Export
   distribution archive, Exit.
 - **Options** — Settings, Pre-save script, Post-save script, Translation editor.
-- **Help** — About.
+- **Help** — Check for updates, About.
 
 ## Tabs
 
@@ -51,3 +51,13 @@ met — the `conditionalFileInstalls` section of a FOMOD.
 XIMOD supports **dark**, **light** and **system** themes (Settings). The built-in tool
 windows (translation editor, properties, XML editor) are independent, movable and
 resizable, and remember their position and size between sessions.
+
+## Update notifications
+
+XIMOD can tell you when a newer release is available (added in **1.0.3**). On startup — at
+most once per day — it checks the GitHub Releases page and, if a newer version exists, shows
+a discreet banner below the menu bar with **Download** links (Nexus and GitHub), **Skip this
+version** (don't remind me for that version) and **Later** (hide until next launch). You can
+also check on demand with **Help → Check for updates**. The check is a single small HTTPS
+request and can be turned off in **Settings → Check for updates on startup**. See
+[[Configuration]] for what is stored and the privacy note.
