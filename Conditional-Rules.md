@@ -79,6 +79,33 @@ Players who don't have `SomeMod.esp` active simply won't be offered the patch st
 
 ---
 
+## Worked example — show several steps from a single multiple-choice page
+
+A page (install step) is never tied directly to an option: it is shown whenever its
+**visibility condition** is met. That is how you make one multiple-choice page open a
+different step for *each* option the player ticks.
+
+Goal: page 1 offers A, B, C, D; ticking A and B shows pages A and B, ticking A, B and C shows
+three pages, and so on.
+
+1. **Page 1 — the choices.** Add a group of type **SelectAny** (any number, including none)
+   with the options A, B, C and D.
+2. **Each option sets a flag.** On option A, add a **condition flag** that it sets when
+   selected — for example `want_A = on`. Do the same for B, C and D (`want_B`, `want_C`,
+   `want_D`).
+3. **Each target page is shown by its flag.** Create pages A, B, C and D. On each one, open
+   the **Step visibility conditions** panel, set the operator to **And**, and add a **Flag**
+   condition: `want_A = on` for page A, `want_B = on` for page B, and so on.
+
+Result: ticking A and B sets `want_A` and `want_B`, so only pages A and B appear; the other
+pages are skipped. Tick A, B and C and you get three pages. You do not need a catch-all
+"choose your own" option — each choice queues its own page automatically.
+
+> **Tip:** use the [[interactive preview|Built-in Tools]] to step through it and confirm the
+> right pages appear for each combination of choices.
+
+---
+
 ## Where this ends up in the XML
 
 - The Plugin dependencies panel writes each option's `<dependencyType>` block (a

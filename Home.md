@@ -29,6 +29,7 @@ Rust port of Wenderer's original [FOMOD Creation Tool](https://www.nexusmods.com
 - **32 interface languages**, including non-Latin scripts (Japanese, Simplified Chinese, Korean, Russian…), with bundled Noto fonts loaded on demand.
 - **Command-line mode** (`validate` / `build` / `package`) for scripts and CI.
 - **Update notifications**: an optional, once-a-day check that tells you when a newer release is out (see [[Configuration]]).
+- **Not limited to Bethesda**: FOMOD is a mod-manager format, so the installers you build work in any game handled by a FOMOD-capable manager (Vortex, Mod Organizer 2) — Palworld and others included. The built-in game list only fills in the `info.xml` categories. See [[Supported Games]].
 
 ## Quick links
 
