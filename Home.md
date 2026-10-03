@@ -1,4 +1,6 @@
-# XIMOD Architect
+# XIMOD Architect — XML Builder
+
+*The XML installer, designed for your Mods.*
 
 **A modern, cross-platform FOMOD installer creation tool for Bethesda game mods.**
 Skyrim · Fallout · Starfield · Oblivion · Morrowind
@@ -13,6 +15,10 @@ Written in **Rust** and running on **Windows, Linux and macOS**, XIMOD Architect
 Rust port of Wenderer's original [FOMOD Creation Tool](https://www.nexusmods.com/fallout4/mods/6821), published with permission
 (see [[Credits and Permissions]]).
 
+> **New in 1.0.4** — a fresh **XML Builder** look and splash, and a productivity feature:
+> assign one install **destination to a whole group — or a whole page — at once**, instead
+> of editing each file. See [[User Interface]].
+
 > **New in 1.0.2** — the conditional-rules editors are now built into the graphical
 > interface: a **Plugin dependencies** panel (make an option's type depend on an `.esp`
 > state or a flag) and a **Step visibility conditions** panel (show a step only when its
@@ -23,6 +29,7 @@ Rust port of Wenderer's original [FOMOD Creation Tool](https://www.nexusmods.com
 - Visual FOMOD editor in four tabs: **Mod Info**, **Install Steps**, **Required Installs**, **Conditional Installs**.
 - Full **ModuleConfig 5.0** support: five group selection types, five option types, condition flags, dependency patterns, conditional installs.
 - **Visual conditional-rules editors** (1.0.2): a **Plugin dependencies** panel for dynamic option types and a **Step visibility conditions** panel — build branching installers without touching the XML. See [[Conditional Rules]].
+- **Same destination for a whole group / page** (1.0.4): assign one install destination to every plugin in a group — or an entire page — at once, instead of editing each file's destination. See [[User Interface]].
 - Generates `fomod/info.xml` and `fomod/ModuleConfig.xml` (UTF-8), with automatic encoding detection when reopening files made by other tools.
 - One-click export of a ready-to-upload **distribution `.zip`**, and merging of two FOMODs.
 - Built-in **XML editor** with live validation, a read-only **country/language explorer**, and an in-app **translation editor**.

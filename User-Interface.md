@@ -39,6 +39,15 @@ sees and the install order. The selected item stays selected and follows its new
 
 See [[Conditional Rules]] for the full reference.
 
+**Same destination for a whole group / page (1.0.4).** To send several options to the same
+place without editing each file, use the bulk-destination controls. The group editor has a
+**Destination for the whole group** field with an **Apply to all plugins in this group**
+button, and the step has a collapsible **Install destination (whole page)** panel with an
+**Apply to all plugins on this page** button. Each writes that destination onto every file
+of every plugin concerned and reports how many files were updated. The button stays disabled
+until the plugins actually contain files, and you can still fine-tune any individual
+destination afterwards in a plugin's file table.
+
 ### Required Installs
 Files and folders that are always installed, regardless of the player's choices.
 
