@@ -15,15 +15,26 @@ In portable mode, next to the executable; when installed, in `%APPDATA%\XIMOD Ar
 (Windows), `~/.config/XIMOD Architect` (Linux) or `~/Library/Application Support/XIMOD
 Architect` (macOS). See [[Configuration]].
 
-### The up/down arrows don't select the next item
-They are **reorder** buttons, not navigation — they move the selected step/group/plugin to
-a new position (the order matters in a FOMOD). To *select* a different item, click it in the
-list. See [[User Interface]].
+### How do I reorder steps, groups or options?
+Drag them in the project tree (an option can be dropped into another group). The order
+matters in a FOMOD: it is the order the player sees. See [[User Interface]].
+
+### The installer only remembers the last page I selected
+A condition flag holds **one value at a time**. If several options of a menu page set the
+same flag to different values, only the last one survives and only one later page can
+open. Give each option its **own flag** and test that flag on its page. The condition
+editor shows at a glance which option sets what. See [[Conditional Rules]].
+
+### A FOMOD made with another tool shows a warning on load
+XIMOD reports the constructions it cannot model instead of dropping them silently. Nested
+conditions, module dependencies and the other ModuleConfig 5.0 features are supported, so
+this is rare; see [[FOMOD Format]].
 
 ### Some characters show as empty squares
 That means a glyph is missing from the current font. XIMOD bundles Noto fonts for every
 writing system and loads them on demand; if you see boxes, make sure the `assets/fonts`
-folder shipped alongside the executable.
+folder shipped alongside the executable. Fonts are chosen per writing system (Japanese,
+Chinese, Korean, Arabic, Greek…), including for the texts of your own project.
 
 ### Linux: the app won't start / missing libraries
 Install the runtime dependencies with `packaging/linux/build-deps.sh` (Debian/Ubuntu,
@@ -42,4 +53,8 @@ for updates on startup**, or trigger it manually with **Help → Check for updat
 [[Configuration]].
 
 ### Can I use it without a GUI?
-Yes — see [[Command Line]] for `validate` / `build` / `package`.
+Yes — see [[Command Line]]: `validate`, `build`, `package`, `batch`, `simulate`,
+`translate`, `inspect`, `archive`…
+
+### Can I translate a FOMOD I downloaded?
+Yes, without touching its XML structure: see [[Translating FOMODs]].

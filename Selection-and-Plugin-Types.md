@@ -13,8 +13,8 @@ A group's selection type controls how many plugins the player may choose in it.
 
 ## Plugin (option) types
 A plugin's *default type* tells the manager how the option should behave/appear. It can
-also be made **dynamic**: since **1.0.2**, the **Plugin dependencies** panel lets you keep a
-default type and add patterns (operator `And`/`Or`, a target type, and file/flag conditions)
+also be made **dynamic**: the **dependency patterns** of the option keep a default type
+and add patterns (a condition — flags, files, versions, nested groups — and a target type)
 that switch the option's type at install time — for example *NotUsable* by default and
 *Optional* only when a required `.esp` is active. See [[Conditional Rules]].
 

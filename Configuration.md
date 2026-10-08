@@ -16,9 +16,12 @@ automatically:
 
 ## What is stored
 `Config.ini` keeps your interface language and country, theme, font size, "replace
-newlines" option, splash-screen duration, recent files, the update-check preferences
-(`CheckUpdates`, `LastUpdateCheck`, `SkipUpdateVersion`), and the remembered positions and
-sizes of the free tool windows. It is a plain INI file; you normally never edit it by hand.
+newlines" option, splash-screen duration, recent files, the pre/post-save scripts, the
+number of backups kept and the autosave interval, whether plugin masters become
+conditions automatically, the update-check preferences (`CheckUpdates`,
+`LastUpdateCheck`, `SkipUpdateVersion`), and the remembered positions and sizes of the
+free tool windows. Templates, the translation memory, extracted archives and crash
+recoveries live in sub-folders of the same configuration directory. It is a plain INI file; you normally never edit it by hand.
 
 > On uninstall (Windows installer), the app and its data are removed but your
 > `%APPDATA%\XIMOD Architect` settings are kept on purpose, so a reinstall restores your

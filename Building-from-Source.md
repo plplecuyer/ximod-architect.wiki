@@ -1,10 +1,9 @@
 # Building from Source
 
 ## Prerequisites
-- **Rust 1.98.1+** — install from <https://rustup.rs>. (The project uses the 2024 edition;
-  the declared minimum supported Rust version is `rust-version = "1.98.1"` (version 1.0.2 was
-  built with 1.97.1; 1.0.3 and later use 1.98.1), so a recent toolchain is required. Run
-  `rustup update` if `cargo build` reports a too-old toolchain.)
+- **Rust 1.98.1+** — install from <https://rustup.rs>. The project uses the 2024 edition
+  and declares `rust-version = "1.98.1"`, so a recent toolchain is required; run
+  `rustup update` if `cargo build` reports a too-old toolchain.
 - **Linux only:** system development libraries. The quickest way is the helper script,
   which detects your distribution (Debian/Ubuntu, Fedora, Arch):
 
@@ -29,7 +28,12 @@ cargo run --release        # build and run
 ```
 
 The executable is `target/release/ximod-architect` (`.exe` on Windows). Make sure the
-`assets/` folder is next to it at runtime.
+`assets/` folder (data, fonts, locales) and the `Manuals/` folder are next to it at
+runtime.
+
+## Checks
+`cargo fmt --all --check`, `cargo clippy --all-targets -- -D warnings` and `cargo test`
+(about 300 tests) run in CI on every push; please keep them green.
 
 ## Application icons
 Place your icons in `assets/icons/` before building: `ximod-architect.ico` (Windows,
@@ -45,9 +49,9 @@ embedded at compile time via `build.rs`), `ximod-architect.icns` (macOS),
 ## Automated builds (CI)
 The GitHub Actions workflow `.github/workflows/release.yml` builds Linux, Windows and macOS
 binaries — and the Windows `setup.exe` — automatically on every `vX.Y.Z` tag, and attaches
-them to a GitHub Release. Push a tag to trigger it:
+them to a GitHub Release whose text comes from `RELEASE_NOTES_<tag>.md`. Push a tag to trigger it:
 
 ```bash
-git tag -a v1.0.3 -m "XIMOD Architect 1.0.3"
-git push origin v1.0.3
+git tag -a v2.0.0 -m "XIMOD Architect 2.0.0"
+git push origin v2.0.0
 ```

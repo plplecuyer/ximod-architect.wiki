@@ -1,11 +1,15 @@
 ### XIMOD Architect
 
 - [[Home]]
+- [[What's New in 2.0.0]]
 
 **Using XIMOD**
 - [[Installation]]
 - [[Getting Started]]
 - [[User Interface]]
+- [[Installer Preview]]
+- [[Checks and Validation]]
+- [[Translating FOMODs]]
 - [[Built-in Tools]]
 - [[Command Line]]
 - [[Configuration]]

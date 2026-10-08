@@ -1,72 +1,88 @@
 # User Interface
 
-The main window is organized as a menu bar plus four tabs.
+The main window is made up of five areas: the **menu bar** and, just below it, the
+**toolbar** (New, Open, Save, Validate, Preview, Export); the **project tree** on the
+left; the **inspector** in the centre; the **Problems panel** at the bottom (after a
+validation); and the **status bar** (last message on the left; number of steps and options
+and the "Modified" marker on the right). Several projects can be open at once, each in its
+own **tab**; the window title and the tab show the mod name, with a ● dot while there are
+unsaved changes.
+
+## The project tree
+
+The tree lists **Mod information**, then the **installation steps** with their **groups**
+and **options**, then **Required files** and the **Conditional sets**. A click selects a
+node and shows it in the inspector; a double-click on a step or a group does the same and
+expands it. Right-click a step or a group for its context menu: add a group or an option, duplicate,
+delete, save as template (steps), and the **Expand / Collapse** submenus (All, Selected,
+from Selected).
+
+Steps, groups and options are reordered by **drag-and-drop** (an option can be dragged
+into another group); the order matters, since it is the order the player sees.
+
+The tree can be driven from the keyboard while no text field has the focus: ↑ and ↓ move
+a cursor ring from row to row, → unfolds a node (or enters it), ← folds it (or climbs to
+its parent), and Enter shows the row under the cursor in the inspector. The same rules
+apply to every tree in XIMOD (the condition editor, the preview's file tree), and ↑ ↓ Page
+Up / Page Down / Home / End work in every table.
+
+## The inspector
+
+The inspector shows the editor of the selected node:
+
+- **Mod information** — name, author, version, website, game, category, header image,
+  description, plus the **Workspace** (root folder) and, under *Advanced*, the module
+  dependencies and explicit ordering. This becomes `info.xml`.
+- **Step** — name, *visibility conditions* (shown only when they match), the destination
+  for all its options.
+- **Group** — name, selection type (see [[Selection and Plugin Types]]), destination for
+  all its options.
+- **Option** — name, description, image, default type, **condition flags** it sets,
+  **dependency patterns** that make its type dynamic, and the **Source** table of files
+  and folders it installs (type, source, destination, priority, always install, install
+  if usable), with drop zones for files from the system.
+- **Required files** — files and folders always installed.
+- **Conditional set** — files installed only when a condition (flags and/or dependencies,
+  nested groups allowed) is met.
+
+Every FOMOD concept has an ⓘ marker whose tooltip explains it in plain language.
 
 ## Menus
 
-- **File** — New, Open folder, Open file, Save, Recent files, Merge FOMOD, Export
-  distribution archive, Exit.
-- **Options** — Settings, Pre-save script, Post-save script, Translation editor.
-- **Help** — Check for updates, About.
+- **File** — New, New from folder…, Open folder…, Open file…, Open archive…, Save, Save
+  as…, Restore a backup…, Merge FOMOD…, Export distribution archive…, Close FOMOD, Close
+  all FOMODs, Recent, Quit.
+- **Edit** — Undo, Redo.
+- **Project** — Validate FOMOD, Preview installer…, Condition editor…, Translate a
+  FOMOD…, Compare with…, Templates…, XML Editor.
+- **Tools** — Settings…, Pre-Save Script…, Post-Save Script…, Plugin report…, Archive
+  contents…, Nexus description…, Project strings…, Translate the interface…, Properties….
+- **Help** — User manual (F1), Check for updates…, About.
 
-## Tabs
+Shortcuts: Ctrl+N new, Ctrl+O open folder, Ctrl+Shift+O open file, Ctrl+S save,
+Ctrl+Shift+S save as, Ctrl+Z / Ctrl+Y undo / redo, Ctrl+, settings, Ctrl+Q quit (Ctrl is
+Cmd on macOS).
 
-### Mod Info
-The mod's metadata: name, author, version, website URL, game, category, header image and
-description. This becomes `info.xml`.
+## Undo, notifications, saving
 
-### Install Steps
-The heart of the editor. A step contains **groups**, and a group contains **plugins**:
-
-- The **step tabs** run along the top; click one to edit it.
-- The left column lists the **groups** of the selected step and, below, the **plugins** of
-  the selected group.
-- The right column shows the **details** of the selected plugin: name, description, default
-  type, image, condition flags, and the files/folders it installs.
-
-**Selecting vs. reordering.** Click an item to *select* it (its details appear on the
-right). The **arrow buttons** (◀ ▶ for steps, ▲ ▼ for groups and plugins) *reorder* the
-selected item — they change its position in the list, which determines the order the player
-sees and the install order. The selected item stays selected and follows its new position.
-
-**Conditional rules (1.0.2).** Two panels in this tab let you make the installer dynamic:
-
-- a **Plugin dependencies** panel in the selected plugin's details, to make its *type*
-  depend on the state of an `.esp` or a flag (e.g. *NotUsable* until a required plugin is
-  active);
-- a **Step visibility conditions** panel for the selected step, to show that step only when
-  its conditions match.
-
-See [[Conditional Rules]] for the full reference.
-
-**Same destination for a whole group / page (1.0.4).** To send several options to the same
-place without editing each file, use the bulk-destination controls. The group editor has a
-**Destination for the whole group** field with an **Apply to all plugins in this group**
-button, and the step has a collapsible **Install destination (whole page)** panel with an
-**Apply to all plugins on this page** button. Each writes that destination onto every file
-of every plugin concerned and reports how many files were updated. The button stays disabled
-until the plugins actually contain files, and you can still fine-tune any individual
-destination afterwards in a plugin's file table.
-
-### Required Installs
-Files and folders that are always installed, regardless of the player's choices.
-
-### Conditional Installs
-Files installed only when a set of conditions (condition flags and/or dependencies) is
-met — the `conditionalFileInstalls` section of a FOMOD.
+Every edit can be undone (Ctrl+Z) and redone (Ctrl+Y); keystrokes in the same field are
+merged. Successes, warnings and errors appear as **notifications** in the top-right corner
+(errors stay until closed). Saving a project that has no folder yet asks where to save it;
+files are written atomically, previous versions are kept as rotating backups, and an
+autosave interval can be set in Settings.
 
 ## Themes and windows
 
-XIMOD supports **dark**, **light** and **system** themes (Settings). The built-in tool
-windows (translation editor, properties, XML editor) are independent, movable and
-resizable, and remember their position and size between sessions.
+XIMOD supports **dark**, **light** and **system** themes and an interface font size
+(Settings). The tool windows — installer preview, condition editor, translation windows,
+properties, XML editor — are independent, movable and resizable, and remember their
+position and size between sessions. At first launch the Settings window and the country
+picker stay on top of the main window.
 
 ## Update notifications
 
-XIMOD can tell you when a newer release is available (added in **1.0.3**). On startup — at
-most once per day — it checks the GitHub Releases page and, if a newer version exists, shows
-a discreet banner below the menu bar with **Download** links (Nexus and GitHub), **Skip this
-version** (don't remind me for that version) and **Later** (hide until next launch). You can
-also check on demand with **Help → Check for updates**. The check is a single small HTTPS
-request and can be turned off in **Settings → Check for updates on startup**. See
-[[Configuration]] for what is stored and the privacy note.
+On startup — at most once per day — XIMOD checks the GitHub Releases page and, if a newer
+version exists, shows a discreet banner below the menu bar with **Download** links (Nexus
+and GitHub), **Skip this version** and **Later**. You can also check on demand with
+**Help → Check for updates**. The check is a single small HTTPS request and can be turned
+off in **Settings**. See [[Configuration]].
