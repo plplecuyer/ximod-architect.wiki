@@ -56,6 +56,33 @@ the condition of the node selected in the main window as a readable sentence
 the Expand / Collapse menus and the keyboard navigation of every tree. See
 [[Checks and Validation]].
 
+## Presets with customisable defaults
+
+A common wish: let the player pick a **preset** and be done, or pick a preset and still
+adjust a few features, without ever installing two conflicting versions of the same file.
+The recipe separates *deciding* from *installing*:
+
+1. the preset option sets **flags only** (one per feature) and installs nothing;
+2. each *Customise feature X* option opens that feature's page (step visibility on a
+   flag) and resets its flags;
+3. on the feature page, the variant the preset chose is **Recommended when the preset
+   flag is set** (dynamic type), so it comes pre-ticked; the page, shown later, overwrites
+   the preset's flag;
+4. all the files are copied by **conditional sets** keyed on the final flag values — one
+   source of truth per feature, so nothing is installed twice.
+
+**Project → Preset wizard…** builds all of this for you, from existing pages or from a
+quick description of the features (see [[Built-in Tools]]); § 7.5 of the manual gives
+the complete XML.
+
+## Welcome and closing pages
+
+The wizard is drawn by the mod manager: an author controls names, descriptions and
+images — no fonts, colours or free layout. A welcome page is a first step with a single
+*SelectAll* group holding one *Required* option whose description is the welcome text and
+whose image is the visual; a closing page is the same as the last step. A page cannot
+show a summary of the player's choices (§ 7.6 of the manual).
+
 ## Testing
 
 Use the [[Installer Preview]] to walk through the installer as a player and confirm that

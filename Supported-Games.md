@@ -17,8 +17,12 @@ available out of the box:
 
 ## Extending the list
 The games and their categories live in an editable JSON file:
-`assets/data/Categories.json`. You can add a game or adjust categories **without
-recompiling** — edit the file and restart the app. This list was compiled from Nexus for
+`assets/data/Categories.json`. Since 2.1.0 you do not need to touch it: **Tools →
+Games / categories…** adds, corrects or removes a game — identifier, name, Nexus slug,
+light-plugin record limit, base master files, Nexus categories — checks the entries as you
+type and applies the new list immediately. If the shipped file is read-only, the edits go
+to a per-user copy that is read first (see [[Configuration]]). Editing the JSON by hand
+still works; restart the app afterwards. This list was compiled from Nexus for
 each Bethesda game (it is not derived from the original tool, which targeted Fallout 4).
 
 Related data files in `assets/data/` — `Countries.json`, `Languages.json`,

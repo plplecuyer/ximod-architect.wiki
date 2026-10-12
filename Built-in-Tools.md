@@ -5,6 +5,20 @@ editor) are described in [[Checks and Validation]]; the simulator in [[Installer
 the translation of existing installers in [[Translating FOMODs]]. This page covers the
 other tools.
 
+## Preset wizard
+**Project → Preset wizard…** generates a "preset + customise" installer on the current
+project. Tab **From existing pages**: tick the steps that are feature pages, check the
+generated names (installation-mode step, preset group, customise group, preset flag,
+*None* option) and define the presets in a matrix — one option or *(none)* per exclusive
+group, any number in a multiple-choice group. Tab **New skeleton**: describe features
+(page name, exclusive or multiple choice, one variant per line) and *Create pages* adds
+them without files. **Apply** inserts the installation-mode page first, makes every
+feature page visible only when its *Customise* option is ticked, flags the options and
+marks the preset's choices *Recommended* under that preset, adds *None* to exclusive
+groups and moves the options' files to conditional installs — one undoable edit. Check
+the result with the [[Installer Preview]]. The technique is explained in
+[[Conditional Rules]] and in § 7.5 of the manual.
+
 ## New from folder
 **File → New from folder…** scans a mod folder and proposes a skeleton installer where
 each sub-folder becomes an option (grouped as you choose), with an obvious header image
@@ -26,7 +40,9 @@ another FOMOD to the current project — useful when consolidating variants or a
 
 ## Backups and recovery
 Every save keeps the previous `info.xml` and `ModuleConfig.xml` under `fomod/backups`
-(rotating; the number kept is a setting). **File → Restore a backup…** lists them with the
+(rotating; the number kept is a setting, and `0` turns backups off). That folder is
+**never included** in the archives made by *Export distribution archive…*; if you zip the
+mod yourself, leave it out (or use *Delete all backups* first). **File → Restore a backup…** lists them with the
 number of differences from the current project, and lets you compare or restore one. An
 autosave interval can be set, and if the application ever closes unexpectedly, every
 project with unsaved changes is written to `crash_recovery/<date>/` under the
@@ -70,6 +86,17 @@ checked against the project model and the ModuleConfig 5.0 schema.
 **Tools → Translate the interface…** translates XIMOD's own interface, directly in the
 app. Macros and `{ $variables }` are protected automatically so you cannot break a string.
 See [[Internationalization]].
+
+## Games / categories editor
+**Tools → Games / categories…** maintains the list of games offered in the Mod Info page
+and their Nexus categories without editing `Categories.json` by hand: identifier, name,
+Nexus slug, light-plugin limit, base master files and categories, checked as you type.
+See [[Supported Games]].
+
+## Tree colours
+**Tools → Tree colours…** sets one colour per kind of row of the project tree, per theme,
+with the **Select a colour** picker (AutoCAD colour index or true colours). See
+[[User Interface]].
 
 ## Properties explorer
 **Tools → Properties…** browses the bundled **country / language database** (ISO codes,

@@ -52,6 +52,19 @@ automatically; you follow a link to Nexus or GitHub. You can disable it in **Set
 for updates on startup**, or trigger it manually with **Help → Check for updates**. See
 [[Configuration]].
 
+### A `backups` folder appeared inside my `fomod` folder
+That is intended: before each save, XIMOD copies the previous `info.xml` and
+`ModuleConfig.xml` to `fomod/backups/<date-time>/` so you can compare or roll back with
+**File → Restore a backup…**; only the most recent ones are kept (Settings → *Backups to
+keep*, `0` disables them). The folder is **excluded automatically** from **File → Export
+distribution archive…**. If you compress the mod by hand, leave that folder out, or empty
+it with *Delete all backups* in the restore window first. See [[Built-in Tools]].
+
+### How do I make presets that the player can still adjust?
+Use **Project → Preset wizard…** — it builds the whole "preset + customise" pattern,
+with the preset's choices pre-ticked on the feature pages and no double installs. The
+technique is explained on [[Conditional Rules]].
+
 ### Can I use it without a GUI?
 Yes — see [[Command Line]]: `validate`, `build`, `package`, `batch`, `simulate`,
 `translate`, `inspect`, `archive`…

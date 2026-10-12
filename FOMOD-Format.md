@@ -14,7 +14,7 @@ required installs, installation steps with their option groups and options (the 
 option installs, its condition flags and dependency patterns), and conditional installs.
 XIMOD builds this from the project tree.
 
-XIMOD Architect 2.0 covers the **whole ModuleConfig 5.0 schema**, including the parts
+XIMOD Architect 2 covers the **whole ModuleConfig 5.0 schema**, including the parts
 version 1 left out:
 
 - nested `<dependencies>` groups with `And` / `Or` at every level;

@@ -13,7 +13,12 @@ Written in **Rust** and running on **Windows, Linux and macOS**, XIMOD Architect
 Rust port of Wenderer's original [FOMOD Creation Tool](https://www.nexusmods.com/fallout4/mods/6821), published with permission
 (see [[Credits and Permissions]]).
 
-> **Version 2.0.0** is a complete overhaul: a new interface built around a project tree
+> **Version 2.1.0** adds a **preset wizard** that builds "preset + customise" installers in
+> one step, **tree colours** per kind of node, file dialogs that remember where you were,
+> one-click destinations for required and conditional files, and a games / categories
+> editor. See [[What's New in 2.1.0]].
+>
+> **Version 2.0.0** was a complete overhaul: a new interface built around a project tree
 > and an inspector, full coverage of the FOMOD format, an installer preview that shows the
 > installer as players will see it, lossless translation of existing FOMODs, and a set of
 > checks that catch broken installers before they are published. See [[What's New in 2.0.0]].
@@ -22,7 +27,10 @@ Rust port of Wenderer's original [FOMOD Creation Tool](https://www.nexusmods.com
 
 - **Visual editor**: a project tree (mod information, steps, groups, options, required
   files, conditional sets) with an inspector, undo / redo, drag-and-drop reordering and
-  keyboard navigation everywhere. See [[User Interface]].
+  keyboard navigation everywhere, and colours per kind of node. See [[User Interface]].
+- **Preset wizard**: presets that pre-select features, feature pages shown on demand with
+  the preset's choices as defaults, files in conditional installs so nothing is installed
+  twice — generated in one undoable step. See [[Conditional Rules]].
 - **The whole ModuleConfig 5.0 format**: five group selection types, five option types,
   condition flags, dependency patterns, conditional installs, **nested AND / OR condition
   groups**, module dependencies, `alwaysInstall` / `installIfUsable`, explicit ordering,
@@ -51,6 +59,7 @@ Rust port of Wenderer's original [FOMOD Creation Tool](https://www.nexusmods.com
 
 ## Quick links
 
+- [[What's New in 2.1.0]] — preset wizard, tree colours and the other additions
 - [[What's New in 2.0.0]] — the highlights of version 2
 - [[Installation]] — download and install (Windows / Linux / macOS)
 - [[Getting Started]] — create your first FOMOD
@@ -59,13 +68,13 @@ Rust port of Wenderer's original [FOMOD Creation Tool](https://www.nexusmods.com
 - [[Checks and Validation]] — Problems panel, conflicts, plugins, images
 - [[Conditional Rules]] — flags, dependencies, nested groups, condition editor
 - [[Translating FOMODs]] — translate an existing installer without touching its XML
-- [[Built-in Tools]] — templates, comparison, backups, Nexus description, archives
+- [[Built-in Tools]] — preset wizard, templates, comparison, backups, Nexus description, archives, games editor
 - [[Command Line]] — headless usage
 - [[FOMOD Format]] — what the generated files contain
 - [[Selection and Plugin Types]] — reference
 - [[Internationalization]] — languages and translating the UI
 - [[Configuration]] — where settings are stored
-- [[Supported Games]] — the built-in list and how to extend it
+- [[Supported Games]] — the built-in list and the games / categories editor
 - [[FAQ]] — common questions and troubleshooting
 - [[Building from Source]] — compile it yourself
 - [[Contributing]] — how to help

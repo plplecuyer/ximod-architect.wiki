@@ -20,8 +20,14 @@ newlines" option, splash-screen duration, recent files, the pre/post-save script
 number of backups kept and the autosave interval, whether plugin masters become
 conditions automatically, the update-check preferences (`CheckUpdates`,
 `LastUpdateCheck`, `SkipUpdateVersion`), and the remembered positions and sizes of the
-free tool windows. Templates, the translation memory, extracted archives and crash
+free tool windows, and the **project-tree colours** (`[TreeColors]`, `TreeDark_<kind>` /
+`TreeLight_<kind>` = r,g,b). Templates, the translation memory, extracted archives and crash
 recoveries live in sub-folders of the same configuration directory. It is a plain INI file; you normally never edit it by hand.
+
+When the games list is edited with **Tools → Games / categories…** and the shipped
+`assets/data/Categories.json` is not writable (e.g. under `C:\Program Files`), the edited
+list is saved to `data/Categories.json` in this configuration directory, and that copy is
+read first from then on.
 
 > On uninstall (Windows installer), the app and its data are removed but your
 > `%APPDATA%\XIMOD Architect` settings are kept on purpose, so a reinstall restores your

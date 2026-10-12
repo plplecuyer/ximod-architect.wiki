@@ -17,6 +17,10 @@ expands it. Right-click a step or a group for its context menu: add a group or a
 delete, save as template (steps), and the **Expand / Collapse** submenus (All, Selected,
 from Selected).
 
+Each kind of row has its own colour — mod information, steps, groups, options, required
+files, conditional installs — set with **Tools → Tree colours…** (one set per theme; the
+selected row keeps the normal text colour).
+
 Steps, groups and options are reordered by **drag-and-drop** (an option can be dragged
 into another group); the order matters, since it is the order the player sees.
 
@@ -40,10 +44,12 @@ The inspector shows the editor of the selected node:
 - **Option** — name, description, image, default type, **condition flags** it sets,
   **dependency patterns** that make its type dynamic, and the **Source** table of files
   and folders it installs (type, source, destination, priority, always install, install
-  if usable), with drop zones for files from the system.
-- **Required files** — files and folders always installed.
+  if usable), with drop zones for files from the system. *Add file* / *Add folder* open
+  in the parent of the last folder you picked.
+- **Required files** — files and folders always installed, with a destination for all of
+  them in one click.
 - **Conditional set** — files installed only when a condition (flags and/or dependencies,
-  nested groups allowed) is met.
+  nested groups allowed) is met, with a destination for the whole set in one click.
 
 Every FOMOD concept has an ⓘ marker whose tooltip explains it in plain language.
 
@@ -54,9 +60,10 @@ Every FOMOD concept has an ⓘ marker whose tooltip explains it in plain languag
   all FOMODs, Recent, Quit.
 - **Edit** — Undo, Redo.
 - **Project** — Validate FOMOD, Preview installer…, Condition editor…, Translate a
-  FOMOD…, Compare with…, Templates…, XML Editor.
-- **Tools** — Settings…, Pre-Save Script…, Post-Save Script…, Plugin report…, Archive
-  contents…, Nexus description…, Project strings…, Translate the interface…, Properties….
+  FOMOD…, Compare with…, Templates…, Preset wizard…, XML Editor.
+- **Tools** — Settings…, Tree colours…, Pre-Save Script…, Post-Save Script…, Plugin
+  report…, Archive contents…, Nexus description…, Project strings…, Translate the
+  interface…, Properties…, Games / categories….
 - **Help** — User manual (F1), Check for updates…, About.
 
 Shortcuts: Ctrl+N new, Ctrl+O open folder, Ctrl+Shift+O open file, Ctrl+S save,
