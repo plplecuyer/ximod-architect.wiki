@@ -1,8 +1,8 @@
 # Building from Source
 
 ## Prerequisites
-- **Rust 1.98.1+** — install from <https://rustup.rs>. The project uses the 2024 edition
-  and declares `rust-version = "1.98.1"`, so a recent toolchain is required; run
+- **Rust 1.99.0+** — install from <https://rustup.rs>. The project uses the 2024 edition
+  and declares `rust-version = "1.99.0"`, so a recent toolchain is required; run
   `rustup update` if `cargo build` reports a too-old toolchain.
 - **Linux only:** system development libraries. The quickest way is the helper script,
   which detects your distribution (Debian/Ubuntu, Fedora, Arch):

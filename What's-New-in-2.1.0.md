@@ -60,4 +60,4 @@ sets.
 
 Projects and FOMODs saved by 2.0.0 open unchanged, and files saved by 2.1.0 are plain
 ModuleConfig 5.0 that every mod manager reads. Building from source still requires
-**Rust 1.98.1** or later.
+**Rust 1.99.0** or later.
