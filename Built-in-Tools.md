@@ -16,7 +16,9 @@ them without files. **Apply** inserts the installation-mode page first, makes ev
 feature page visible only when its *Customise* option is ticked, flags the options and
 marks the preset's choices *Recommended* under that preset, adds *None* to exclusive
 groups and moves the options' files to conditional installs — one undoable edit. Check
-the result with the [[Installer Preview]]. The technique is explained in
+the result with the [[Installer Preview]]. Running the wizard again on a project it already
+transformed loads the existing pages and presets; *Apply* rebuilds the structure (same flag
+names) instead of stacking a second one. The technique is explained in
 [[Conditional Rules]] and in § 7.5 of the manual.
 
 ## Cut, copy and paste

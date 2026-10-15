@@ -57,9 +57,17 @@ and it never changes the project without your confirmation.
   and Maltese editions still used English names).
 - **33 interface languages**, every new string translated (in Chinese, *Duplicate* becomes
   创建副本 so that it differs from the new *Copy*), and 128 interface labels corrected
-  across the languages (typos, incomplete phrases, inconsistent forms); 337 automated tests.
+  across the languages (typos, incomplete phrases, inconsistent forms); 342 automated tests.
 - **Files tables**: an empty *Destination* cell now reads *(root of Data)* in grey, and its
   tooltip explains the path — click the cell to type a destination.
+- **Preset wizard, run again**: on a project it already transformed, the wizard opens with the
+  existing pages, names and presets loaded; add or change presets and *Apply* rebuilds the
+  structure instead of stacking a second one, keeping the flag names.
+- **Destinations after the preset wizard**: one destination for every conditional set at
+  once (Conditional installs tab), and the group / page destinations now also reach the files
+  the wizard moved to conditional installs.
+- **Fixed**: exported ZIP archives dated every file 1980-01-01; files now keep their
+  modification date.
 - **Signature**: the "Created with…" comment at the top of the generated XML files now
   includes the Nexus page, as the original FOMOD Creation Tool did.
 
