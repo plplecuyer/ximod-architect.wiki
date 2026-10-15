@@ -15,9 +15,43 @@ In portable mode, next to the executable; when installed, in `%APPDATA%\XIMOD Ar
 (Windows), `~/.config/XIMOD Architect` (Linux) or `~/Library/Application Support/XIMOD
 Architect` (macOS). See [[Configuration]].
 
+The recent projects (File → Recent, `[RecentFiles]`) are stored in that same file: when
+XIMOD is installed, the `Config.ini` that matters is the per-user one, not a copy next to the
+executable. A project is added to the list when you open it and every time you save it.
+
+### How do I set where a file or folder is installed (the destination)?
+Select the option (or open *Required files* / a conditional set) and click in the
+**Destination** cell of the row in the *Source* table, then type the path relative to the
+game's `Data` folder, e.g. `SKSE\Plugins`. An empty cell — shown as *(root of Data)* —
+installs at the root of `Data`, which is right when the source folder already mirrors the
+game's layout (`meshes`, `textures`, `SKSE`…). To set one destination for many files at
+once, use the destination field of the group, of the page, of *Required files* or of a
+conditional set. See [[User Interface]].
+
+### How do I make an option depend on another mod's .esp (as in FOMOD Creation Tool)?
+In the option's editor, open **Option dependencies**: set the *Default Type* (e.g.
+*NotUsable*), click **New Pattern**, choose the pattern's type (e.g. *Optional* or
+*Recommended*), then **Add Condition** with type **File**, the plugin's file name
+(e.g. `SkyUI_SE.esp`) and the state *Active* (or *Inactive* / *Missing*). The same File
+conditions drive a page's *Visibility conditions* and the *Conditional installs*. When you
+add a plugin to an option, XIMOD also reads its masters and adds those that are neither game
+files nor installed by your mod as File conditions automatically. See [[Conditional Rules]].
+
 ### How do I reorder steps, groups or options?
 Drag them in the project tree (an option can be dropped into another group). The order
 matters in a FOMOD: it is the order the player sees. See [[User Interface]].
+
+### How do I reuse a step, group or option from another mod?
+Open both FOMODs (each in its own tab, or in two XIMOD windows), select the node, **Edit →
+Copy** (Ctrl+C), switch to the other project, select where it should go and **Edit → Paste**
+(Ctrl+V). XIMOD then lists the files the node uses that are missing from this mod's folder
+and the flags it tests that nothing sets here. See [[Built-in Tools]].
+
+### I renamed or moved files and the project lost track of them
+Use **Project → Find missing files…**: it lists what no longer exists and proposes the new
+location (same name elsewhere, or a similar name where it was); **Apply** fixes all the
+references at once. Next time, rename from XIMOD with **Rename on disk…** in the files
+table and the references follow automatically. See [[Built-in Tools]].
 
 ### The installer only remembers the last page I selected
 A condition flag holds **one value at a time**. If several options of a menu page set the

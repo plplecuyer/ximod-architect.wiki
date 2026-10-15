@@ -52,6 +52,6 @@ binaries — and the Windows `setup.exe` — automatically on every `vX.Y.Z` tag
 them to a GitHub Release whose text comes from `RELEASE_NOTES_<tag>.md`. Push a tag to trigger it:
 
 ```bash
-git tag -a v2.1.0 -m "XIMOD Architect 2.1.0"
-git push origin v2.1.0
+git tag -a v2.2.0 -m "XIMOD Architect 2.2.0"
+git push origin v2.2.0
 ```

@@ -19,6 +19,31 @@ groups and moves the options' files to conditional installs — one undoable edi
 the result with the [[Installer Preview]]. The technique is explained in
 [[Conditional Rules]] and in § 7.5 of the manual.
 
+## Cut, copy and paste
+**Edit → Cut / Copy / Paste**, the same commands in a tree node's context menu, or
+Ctrl+X / Ctrl+C / Ctrl+V (while no text field has the focus) move steps, groups and options
+with everything they contain. The clipboard is shared by all open FOMOD tabs and goes
+through the system clipboard, so you can paste into another XIMOD window. A step is pasted
+after the selected step, a group into the selected step, an option into the selected group,
+as one undoable edit. After a paste XIMOD reports the files of the node that are not in this
+mod's folder and the flags it tests that no option of the project sets.
+
+## Rename on disk
+**Rename on disk…** in the files tables (an option's *Source* table, *Required files*, a
+conditional set) renames the selected file or folder in the mod folder and updates every
+reference to it — for a folder, the references inside it too — keeping each reference's
+separator style. Names Windows forbids, a name already taken and a source that no longer
+exists are refused with a message; a capitalisation-only rename works everywhere. Undo
+restores the references, not the name on disk.
+
+## Find missing files
+**Project → Find missing files…** lists the files, folders and images the project uses that
+no longer exist, with candidates from the mod folder: the same name elsewhere (*moved*) or a
+similar unused name where it was (*renamed*). A single *moved* match is pre-selected; pick
+another one, leave the line as is, or *Browse…*. **Apply** updates all the chosen
+references in one undoable edit and scans again; *Rescan* refreshes the list after you
+moved files yourself.
+
 ## New from folder
 **File → New from folder…** scans a mod folder and proposes a skeleton installer where
 each sub-folder becomes an option (grouped as you choose), with an obvious header image

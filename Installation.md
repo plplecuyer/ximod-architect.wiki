@@ -1,6 +1,8 @@
 # Installation
 
-Download the latest files from the [Releases page](https://github.com/plplecuyer/ximod-architect/releases).
+Download the latest files from [Nexus Mods](https://www.nexusmods.com/site/mods/2141) (Files tab)
+or from the GitHub [Releases page](https://github.com/plplecuyer/ximod-architect/releases): both offer
+the Windows, Linux and macOS builds.
 
 ## Windows
 

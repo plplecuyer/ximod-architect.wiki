@@ -16,7 +16,9 @@ What is checked:
 
 - **Referenced files** — sources and images that do not exist under the root, absolute
   paths, paths escaping the root (`..`), and files present under the root that no option
-  installs (informative).
+  installs (informative). When files were moved or renamed, **Project → Find missing
+  files…** proposes where they went and re-points every reference at once (see
+  [[Built-in Tools]]).
 - **Destination conflicts** — two entries landing on the same final path. A conflict is
   *certain* when both entries can be installed together (required files, options of a
   SelectAll / SelectAny group…) and *potential* otherwise; pages gated by flags are

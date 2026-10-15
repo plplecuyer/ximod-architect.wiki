@@ -1,7 +1,12 @@
 # Supported Games
 
-XIMOD Architect supports every Bethesda game category on Nexus. **Eleven games** are
-available out of the box:
+FOMOD is a **mod-manager format**, not a game format: the installers you build work with
+every Bethesda game and with most other games that **Vortex** or **Mod Organizer 2** can
+manage — if a game can be modded with Vortex, it can use a FOMOD installer. The built-in
+list below only fills in the game and the Nexus categories of `info.xml`; it does not limit
+where an installer can be used, and you can add any other game to it (see below).
+
+**Eleven Bethesda games** are available out of the box:
 
 - The Elder Scrolls V: Skyrim (Legendary Edition)
 - Skyrim Special Edition

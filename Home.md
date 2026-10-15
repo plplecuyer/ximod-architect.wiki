@@ -13,7 +13,12 @@ Written in **Rust** and running on **Windows, Linux and macOS**, XIMOD Architect
 Rust port of Wenderer's original [FOMOD Creation Tool](https://www.nexusmods.com/fallout4/mods/6821), published with permission
 (see [[Credits and Permissions]]).
 
-> **Version 2.1.0** adds a **preset wizard** that builds "preset + customise" installers in
+> **Version 2.2.0** adds **cut / copy / paste** of steps, groups and options between open
+> FOMODs (and between two XIMOD windows), **Rename on disk…** that keeps every reference in
+> step, and **Find missing files…** that tells you where moved or renamed files went. See
+> [[What's New in 2.2.0]].
+>
+> **Version 2.1.0** added a **preset wizard** that builds "preset + customise" installers in
 > one step, **tree colours** per kind of node, file dialogs that remember where you were,
 > one-click destinations for required and conditional files, and a games / categories
 > editor. See [[What's New in 2.1.0]].
@@ -27,7 +32,11 @@ Rust port of Wenderer's original [FOMOD Creation Tool](https://www.nexusmods.com
 
 - **Visual editor**: a project tree (mod information, steps, groups, options, required
   files, conditional sets) with an inspector, undo / redo, drag-and-drop reordering and
-  keyboard navigation everywhere, and colours per kind of node. See [[User Interface]].
+  keyboard navigation everywhere, colours per kind of node, and cut / copy / paste of
+  steps, groups and options between FOMODs. See [[User Interface]].
+- **File references kept in step**: rename a source on disk from XIMOD and every reference
+  follows; *Find missing files* proposes where moved or renamed files went. See
+  [[Built-in Tools]].
 - **Preset wizard**: presets that pre-select features, feature pages shown on demand with
   the preset's choices as defaults, files in conditional installs so nothing is installed
   twice — generated in one undoable step. See [[Conditional Rules]].
@@ -59,6 +68,7 @@ Rust port of Wenderer's original [FOMOD Creation Tool](https://www.nexusmods.com
 
 ## Quick links
 
+- [[What's New in 2.2.0]] — cut / copy / paste, rename on disk, find missing files
 - [[What's New in 2.1.0]] — preset wizard, tree colours and the other additions
 - [[What's New in 2.0.0]] — the highlights of version 2
 - [[Installation]] — download and install (Windows / Linux / macOS)
@@ -68,7 +78,7 @@ Rust port of Wenderer's original [FOMOD Creation Tool](https://www.nexusmods.com
 - [[Checks and Validation]] — Problems panel, conflicts, plugins, images
 - [[Conditional Rules]] — flags, dependencies, nested groups, condition editor
 - [[Translating FOMODs]] — translate an existing installer without touching its XML
-- [[Built-in Tools]] — preset wizard, templates, comparison, backups, Nexus description, archives, games editor
+- [[Built-in Tools]] — preset wizard, clipboard, rename on disk, missing files, templates, comparison, backups, Nexus description, archives, games editor
 - [[Command Line]] — headless usage
 - [[FOMOD Format]] — what the generated files contain
 - [[Selection and Plugin Types]] — reference
@@ -83,8 +93,8 @@ Rust port of Wenderer's original [FOMOD Creation Tool](https://www.nexusmods.com
 ## Download
 
 Grab the latest build from the [Releases page](https://github.com/plplecuyer/ximod-architect/releases): a Windows `setup.exe`
-installer, a portable `.zip`, Linux `.tar.gz`, and macOS `.app`/`.dmg`. The Windows build
-is also on [Nexus Mods](https://www.nexusmods.com/site/mods/2141).
+installer, a portable `.zip`, Linux `.tar.gz`, and macOS `.app`/`.dmg`. All three platforms
+are also on [Nexus Mods](https://www.nexusmods.com/site/mods/2141).
 
 The **user manual** (English and French, PDF) ships with the application in the `Manuals`
 folder and opens from **Help → User manual** (F1).
