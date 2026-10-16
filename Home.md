@@ -1,7 +1,7 @@
 # XIMOD Architect
 
-**A modern, cross-platform FOMOD installer creation tool for Bethesda game mods.**
-Skyrim · Fallout · Starfield · Oblivion · Morrowind
+**A modern, cross-platform FOMOD installer creation tool — for mod authors, whatever the game.**
+Any game managed by Vortex or Mod Organizer 2 — Skyrim · Fallout · Starfield · Palworld · and many more
 
 XIMOD Architect is a desktop application that lets you build **FOMOD** installers — the
 guided, step-by-step installers that mod managers use to let players choose options while
@@ -13,7 +13,12 @@ Written in **Rust** and running on **Windows, Linux and macOS**, XIMOD Architect
 Rust port of Wenderer's original [FOMOD Creation Tool](https://www.nexusmods.com/fallout4/mods/6821), published with permission
 (see [[Credits and Permissions]]).
 
-> **Version 2.2.0** adds **cut / copy / paste** of steps, groups and options between open
+> **Version 2.2.1** fixes the **preset wizard** and the installers it builds (files of a page
+> hidden by going back, a double *None* in Vortex), lets you **run the wizard again** to add or
+> change presets, adds a *No preset* choice and one destination for all conditional sets, and
+> keeps the real file dates in ZIP exports. See [[What's New in 2.2.1]].
+>
+> **Version 2.2.0** added **cut / copy / paste** of steps, groups and options between open
 > FOMODs (and between two XIMOD windows), **Rename on disk…** that keeps every reference in
 > step, and **Find missing files…** that tells you where moved or renamed files went. See
 > [[What's New in 2.2.0]].
@@ -68,6 +73,7 @@ Rust port of Wenderer's original [FOMOD Creation Tool](https://www.nexusmods.com
 
 ## Quick links
 
+- [[What's New in 2.2.1]] — preset wizard fixes, running the wizard again, ZIP dates
 - [[What's New in 2.2.0]] — cut / copy / paste, rename on disk, find missing files
 - [[What's New in 2.1.0]] — preset wizard, tree colours and the other additions
 - [[What's New in 2.0.0]] — the highlights of version 2

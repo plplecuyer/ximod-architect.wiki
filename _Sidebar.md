@@ -1,6 +1,7 @@
 ### XIMOD Architect
 
 - [[Home]]
+- [[What's New in 2.2.1]]
 - [[What's New in 2.2.0]]
 - [[What's New in 2.1.0]]
 - [[What's New in 2.0.0]]

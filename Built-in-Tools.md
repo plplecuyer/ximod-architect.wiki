@@ -9,13 +9,18 @@ other tools.
 **Project → Preset wizard…** generates a "preset + customise" installer on the current
 project. Tab **From existing pages**: tick the steps that are feature pages, check the
 generated names (installation-mode step, preset group, customise group, preset flag,
-*None* option) and define the presets in a matrix — one option or *(none)* per exclusive
+*None* and *No preset* options) and define the presets in a matrix — one option or *(none)* per exclusive
 group, any number in a multiple-choice group. Tab **New skeleton**: describe features
 (page name, exclusive or multiple choice, one variant per line) and *Create pages* adds
-them without files. **Apply** inserts the installation-mode page first, makes every
+them without files. **Apply** inserts the installation-mode page first (a single-choice Preset group ending
+with *No preset (build my own)*, and the Customise group), makes every
 feature page visible only when its *Customise* option is ticked, flags the options and
 marks the preset's choices *Recommended* under that preset, adds *None* to exclusive
-groups and moves the options' files to conditional installs — one undoable edit. Check
+groups (a *SelectAtMostOne* group then becomes *SelectExactlyOne*, so Vortex shows a single
+*None*) and moves the options' files to conditional installs — one undoable edit. Each file
+is installed when its page is customised and its option ticked there, or when the page is
+not customised and the chosen preset picked it: going back in the installer and changing
+the first page always installs what the user finally chose. Check
 the result with the [[Installer Preview]]. Running the wizard again on a project it already
 transformed loads the existing pages and presets; *Apply* rebuilds the structure (same flag
 names) instead of stacking a second one. The technique is explained in
