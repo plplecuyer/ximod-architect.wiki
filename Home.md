@@ -13,7 +13,12 @@ Written in **Rust** and running on **Windows, Linux and macOS**, XIMOD Architect
 Rust port of Wenderer's original [FOMOD Creation Tool](https://www.nexusmods.com/fallout4/mods/6821), published with permission
 (see [[Credits and Permissions]]).
 
-> **Version 2.2.1** fixes the **preset wizard** and the installers it builds (files of a page
+> **Version 2.2.2** fixes the installers built by the **preset wizard** for good: every flag
+> is now written by a single group of options, so going back in the installer and
+> re-clicking anything can no longer install something other than what is shown. Existing
+> structures are rebuilt by running the wizard again. See [[What's New in 2.2.2]].
+>
+> **Version 2.2.1** fixed the **preset wizard** and the installers it builds (files of a page
 > hidden by going back, a double *None* in Vortex), lets you **run the wizard again** to add or
 > change presets, adds a *No preset* choice and one destination for all conditional sets, and
 > keeps the real file dates in ZIP exports. See [[What's New in 2.2.1]].
@@ -73,6 +78,7 @@ Rust port of Wenderer's original [FOMOD Creation Tool](https://www.nexusmods.com
 
 ## Quick links
 
+- [[What's New in 2.2.2]] — preset wizard: one flag, one writer
 - [[What's New in 2.2.1]] — preset wizard fixes, running the wizard again, ZIP dates
 - [[What's New in 2.2.0]] — cut / copy / paste, rename on disk, find missing files
 - [[What's New in 2.1.0]] — preset wizard, tree colours and the other additions

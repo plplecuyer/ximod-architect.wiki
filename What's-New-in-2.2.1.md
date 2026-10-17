@@ -5,7 +5,8 @@ what was missing to maintain them. It follows testing by TheRealDoctorNormal on 
 installer of more than 40 pages. The manual describes these changes in § 4.2, § 4.4, § 7.5
 and § 8.29, and the full change list is in
 [`CHANGELOG.md`](https://github.com/plplecuyer/ximod-architect/blob/main/CHANGELOG.md).
-For the features of 2.2.0, see [[What's New in 2.2.0]].
+For the fix that followed, see [[What's New in 2.2.2]]; for the features of 2.2.0, see
+[[What's New in 2.2.0]].
 
 ## Fixed
 

@@ -62,14 +62,22 @@ A common wish: let the player pick a **preset** and be done, or pick a preset an
 adjust a few features, without ever installing two conflicting versions of the same file.
 The recipe separates *deciding* from *installing*:
 
-1. the preset option sets **flags only** (one per feature) and installs nothing;
-2. each *Customise feature X* option opens that feature's page (step visibility on a
-   flag) and resets its flags;
+1. the preset option sets **one flag only** (`preset`) and installs nothing;
+2. for each feature, a two-option group — *Use the preset's choices* / *Customise* —
+   writes that feature's `cust_X` flag `off` or `on`; the feature's page is visible on
+   `cust_X == on`;
 3. on the feature page, the variant the preset chose is **Recommended when the preset
-   flag is set** (dynamic type), so it comes pre-ticked; the page, shown later, overwrites
-   the preset's flag;
-4. all the files are copied by **conditional sets** keyed on the final flag values — one
-   source of truth per feature, so nothing is installed twice.
+   flag is set** (dynamic type), so it comes pre-ticked; the page's options write the
+   feature flag (`feat_X`), and nothing else does;
+4. all the files are copied by **conditional sets**: a variant is installed when the
+   feature is customised and ticked on its page (`cust_X == on AND feat_X == v`), or
+   when it is left to the preset and that preset chose it (`cust_X == off AND
+   preset == P`) — one branch applies, so nothing is installed twice.
+
+The rule behind it: **one flag, one writer**. Mod managers keep the flags in a table
+updated at every click (last writer wins, deselecting removes), so two options that can
+be selected together must never write the same flag — otherwise going back and
+re-clicking one of them silently overrides what the other still shows as selected.
 
 **Project → Preset wizard…** builds all of this for you, from existing pages or from a
 quick description of the features (see [[Built-in Tools]]); § 7.5 of the manual gives
