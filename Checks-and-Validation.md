@@ -33,6 +33,12 @@ What is checked:
   silently at the next save.
 - **Unreachable steps and options** — steps whose visibility can never match, options
   whose flags are never set.
+- **Files on a conditional page** — a page shown only under a flag condition whose options
+  carry files: Vortex installs the files of a selected option even when the page ends up
+  hidden, so they belong in conditional installs.
+- **Per-preset copies edited by hand** — with the preset wizard's *Separate pages per
+  preset*, a copy that no longer matches its template (the next Apply would discard the
+  change).
 
 ## Plugins: masters, ESL, report
 
@@ -51,7 +57,8 @@ light flag.
 
 **Project → Condition editor…** opens an independent window listing every **condition
 flag**: where it is *set by* (options) and *used by* (step visibility, dependency patterns,
-conditional sets), the values set and tested — with values tested but never set, and flags
+conditional sets), the values set and tested — with values tested but never set (the empty
+value, which tests an unset flag, excepted), and flags
 set but never used, highlighted as orphans. Every line is a link that selects the node in
 the main window. A flag can be **renamed everywhere** or its uses deleted, and the
 **condition builder** at the bottom edits the condition of the selected node as a sentence

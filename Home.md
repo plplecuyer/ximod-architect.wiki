@@ -13,8 +13,13 @@ Written in **Rust** and running on **Windows, Linux and macOS**, XIMOD Architect
 Rust port of Wenderer's original [FOMOD Creation Tool](https://www.nexusmods.com/fallout4/mods/6821), published with permission
 (see [[Credits and Permissions]]).
 
-> **Version 2.2.2** fixes the installers built by the **preset wizard** for good: every flag
-> is now written by a single group of options, so going back in the installer and
+> **Version 2.3.0** completes the **preset wizard**: one *Customise* checkbox per page
+> again, and the option to generate **one copy of each feature page per preset**, so that
+> Vortex always opens a page with the chosen preset's defaults. Two new checks, and
+> Fallout 76 and Palworld in the games list. See [[What's New in 2.3.0]].
+>
+> **Version 2.2.2** fixed the installers built by the **preset wizard** for good: every flag
+> is written by a single group of options, so going back in the installer and
 > re-clicking anything can no longer install something other than what is shown. Existing
 > structures are rebuilt by running the wizard again. See [[What's New in 2.2.2]].
 >
@@ -78,6 +83,7 @@ Rust port of Wenderer's original [FOMOD Creation Tool](https://www.nexusmods.com
 
 ## Quick links
 
+- [[What's New in 2.3.0]] — preset wizard: checkboxes, separate pages per preset
 - [[What's New in 2.2.2]] — preset wizard: one flag, one writer
 - [[What's New in 2.2.1]] — preset wizard fixes, running the wizard again, ZIP dates
 - [[What's New in 2.2.0]] — cut / copy / paste, rename on disk, find missing files

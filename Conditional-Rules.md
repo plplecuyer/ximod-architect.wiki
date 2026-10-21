@@ -63,21 +63,29 @@ adjust a few features, without ever installing two conflicting versions of the s
 The recipe separates *deciding* from *installing*:
 
 1. the preset option sets **one flag only** (`preset`) and installs nothing;
-2. for each feature, a two-option group — *Use the preset's choices* / *Customise* —
-   writes that feature's `cust_X` flag `off` or `on`; the feature's page is visible on
-   `cust_X == on`;
+2. for each feature, a *Customise* checkbox writes that feature's `cust_X` flag `on`
+   (unticked, the flag stays unset — tested as the empty value); the feature's page is
+   visible on `cust_X == on`;
 3. on the feature page, the variant the preset chose is **Recommended when the preset
    flag is set** (dynamic type), so it comes pre-ticked; the page's options write the
    feature flag (`feat_X`), and nothing else does;
 4. all the files are copied by **conditional sets**: a variant is installed when the
    feature is customised and ticked on its page (`cust_X == on AND feat_X == v`), or
-   when it is left to the preset and that preset chose it (`cust_X == off AND
+   when it is left to the preset and that preset chose it (`cust_X == "" AND
    preset == P`) — one branch applies, so nothing is installed twice.
 
 The rule behind it: **one flag, one writer**. Mod managers keep the flags in a table
 updated at every click (last writer wins, deselecting removes), so two options that can
 be selected together must never write the same flag — otherwise going back and
 re-clicking one of them silently overrides what the other still shows as selected.
+
+Vortex also works out a page's pre-ticked options only while nothing is selected in it: a
+page already seen keeps the defaults of the preset chosen then. To always show the chosen
+preset's defaults, generate one copy of each feature page per preset, each visible only
+with its preset and writing its own flags (the wizard's *Separate pages per preset*). And
+keep files off the options of pages shown under a condition: Vortex installs the files of a
+selected option even when its page ends up hidden — conditional sets are evaluated the same
+way by every manager.
 
 **Project → Preset wizard…** builds all of this for you, from existing pages or from a
 quick description of the features (see [[Built-in Tools]]); § 7.5 of the manual gives

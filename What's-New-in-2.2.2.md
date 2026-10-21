@@ -6,7 +6,8 @@ going back and choosing again could still install files that were not shown as s
 leave out files that were. The manual describes the new structure in § 7.5 and § 8.29, and
 the full change list is in
 [`CHANGELOG.md`](https://github.com/plplecuyer/ximod-architect/blob/main/CHANGELOG.md).
-For the previous versions, see [[What's New in 2.2.1]] and [[What's New in 2.2.0]].
+For the next version, see [[What's New in 2.3.0]]; for the previous versions, see
+[[What's New in 2.2.1]] and [[What's New in 2.2.0]].
 
 ## The cause: one flag, several writers
 
@@ -49,5 +50,7 @@ with the [[Installer Preview]] and publish the update.
 
 - The wizard's names: the *Customise group* field becomes the *"Use the preset" option* field;
   the *Customise* option label no longer needs `{name}` (it is optional).
+- No more empty squares: the help marker next to section titles, the close buttons and the
+  arrows of some messages now render in every interface language.
 - Manual (32 languages): § 7.5 rewritten around the one-writer rule, with a new XML example;
   § 8.29 updated. Interface strings translated in all 33 languages.

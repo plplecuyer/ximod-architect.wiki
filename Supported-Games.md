@@ -6,7 +6,8 @@ manage — if a game can be modded with Vortex, it can use a FOMOD installer. Th
 list below only fills in the game and the Nexus categories of `info.xml`; it does not limit
 where an installer can be used, and you can add any other game to it (see below).
 
-**Eleven Bethesda games** are available out of the box:
+**Thirteen games** are available out of the box — eleven Bethesda titles, Fallout 76
+and Palworld:
 
 - The Elder Scrolls V: Skyrim (Legendary Edition)
 - Skyrim Special Edition
@@ -15,10 +16,12 @@ where an installer can be used, and you can add any other game to it (see below)
 - Fallout: New Vegas
 - Fallout 4
 - Fallout 4 VR
+- Fallout 76 (mods are BA2 archives; the game loads no extra plugin)
 - The Elder Scrolls IV: Oblivion
 - Oblivion Remastered
 - Morrowind
 - Starfield
+- Palworld (no plugins)
 
 ## Extending the list
 The games and their categories live in an editable JSON file:
